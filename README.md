@@ -6,6 +6,27 @@ Licensed under the [MIT License](./LICENSE). Third-party programs are listed in 
 
 You can open the desktop app and keep notes on this machine without an account. Sign in only when you want Google Drive mirror or the web account vault.
 
+## Collaborators
+
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/sridharchaildn">
+        <img src="https://github.com/sridharchaildn.png" width="80" alt="Sridhar Gudur"/>
+        <br />
+        <sub><b>Sridhar Gudur</b></sub>
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/SSAditya27">
+        <img src="https://github.com/SSAditya27.png" width="80" alt="Aditya"/>
+        <br />
+        <sub><b>Aditya</b></sub>
+      </a>
+    </td>
+  </tr>
+</table>
+
 ## Architecture
 
 Notebook AI is a monorepo:
